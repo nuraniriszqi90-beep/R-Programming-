@@ -1,9 +1,9 @@
 
 {
   "schema_version": 1,
-  "config_version": 1,
+  "config_version": 2,
   "ads_enabled": true,
-  "test_mode": true,
+  "test_mode": false,
   "remote_config": {
     "refresh_interval_seconds": 60,
     "request_timeout_seconds": 5,
@@ -12,28 +12,28 @@
   },
   "banner": {
     "enabled": true,
-    "ad_unit_id": "ca-app-pub-3940256099942544/6300978111",
+    "ad_unit_id": "ca-app-pub-3938232897971810/4598201344",
     "position": "top",
     "size": "banner",
     "all_feature_pages": true
   },
   "native": {
     "enabled": true,
-    "ad_unit_id": "ca-app-pub-3940256099942544/2247696110",
+    "ad_unit_id": "ca-app-pub-3938232897971810/8846594236",
     "position": "inline",
     "all_feature_pages": true,
     "max_ads_per_page": 1
   },
   "interstitial": {
     "enabled": true,
-    "ad_unit_id": "ca-app-pub-3940256099942544/1033173712",
+    "ad_unit_id": "ca-app-pub-3938232897971810/5887232288",
     "interaction_interval": 10,
     "cooldown_seconds": 60,
     "natural_transition_only": true
   },
   "app_open": {
     "enabled": true,
-    "ad_unit_id": "ca-app-pub-3940256099942544/9257395921",
+    "ad_unit_id": "ca-app-pub-3938232897971810/1999958166",
     "show_on_cold_start": true,
     "show_on_resume": true,
     "minimum_app_launches": 3,
@@ -42,7 +42,7 @@
   },
   "rewarded": {
     "enabled": true,
-    "ad_unit_id": "ca-app-pub-3940256099942544/5224354917",
+    "ad_unit_id": "ca-app-pub-3938232897971810/1159675907",
     "lock_features": true,
     "lock_scope": "all_optional_features",
     "persist_unlock": true,
